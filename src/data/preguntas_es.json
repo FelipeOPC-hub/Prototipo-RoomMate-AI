@@ -1,0 +1,47 @@
+{
+  "preguntas": [
+    {
+      "pregunta": "¿cuál es la hora de check-in?",
+      "respuesta": "El check-in es a partir de las 15:00 horas. Si llega antes, podemos guardar su equipaje."
+    },
+    {
+      "pregunta": "¿cuál es la hora de check-out?",
+      "respuesta": "El check-out debe realizarse antes de las 12:00 horas. Puede solicitar check-out tardío sujeto a disponibilidad."
+    },
+    {
+      "pregunta": "¿el desayuno está incluido?",
+      "respuesta": "El desayuno buffet está incluido en la mayoría de nuestras tarifas. Se sirve de 7:00 a 10:30 horas."
+    },
+    {
+      "pregunta": "¿tienen servicio de habitaciones?",
+      "respuesta": "Sí, ofrecemos servicio de habitaciones las 24 horas. Puede consultar el menú en su habitación."
+    },
+    {
+      "pregunta": "¿dónde está la piscina?",
+      "respuesta": "La piscina se encuentra en la azotea del hotel, en el piso 12. Está abierta de 6:00 a 22:00 horas."
+    },
+    {
+      "pregunta": "¿tienen gimnasio?",
+      "respuesta": "Sí, nuestro gimnasio está ubicado en el piso 2 y está disponible las 24 horas para huéspedes."
+    },
+    {
+      "pregunta": "¿puedo pedir toallas extra?",
+      "respuesta": "Por supuesto, puede solicitar toallas adicionales llamando a recepción o al servicio de habitaciones."
+    },
+    {
+      "pregunta": "¿el wi-fi es gratuito?",
+      "respuesta": "Sí, ofrecemos Wi-Fi gratuito de alta velocidad en todas las áreas del hotel y habitaciones."
+    },
+    {
+      "pregunta": "¿tienen estacionamiento?",
+      "respuesta": "Sí, contamos con estacionamiento subterráneo. El costo es de $15 por noche para huéspedes."
+    },
+    {
+      "pregunta": "¿puedo dejar mi equipaje después del check-out?",
+      "respuesta": "Sí, puede dejar su equipaje en recepción sin costo adicional hasta las 18:00 horas."
+    }
+  ],
+  "noResponse": "Lo siento, aún no puedo responder eso.",
+  "placeholder": "Hazme una pregunta sobre el hotel...",
+  "suggestions": ["¿Cuál es la hora de check-in?", "¿El desayuno está incluido?", "¿Tienen gimnasio?"]
+}

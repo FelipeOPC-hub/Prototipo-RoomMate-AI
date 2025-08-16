@@ -1,0 +1,47 @@
+{
+  "preguntas": [
+    {
+      "pregunta": "wann ist der check-in?",
+      "respuesta": "Der Check-in ist ab 15:00 Uhr möglich. Wenn Sie früher ankommen, können wir Ihr Gepäck aufbewahren."
+    },
+    {
+      "pregunta": "wann ist der check-out?",
+      "respuesta": "Der Check-out muss vor 12:00 Uhr erfolgen. Sie können einen späten Check-out je nach Verfügbarkeit beantragen."
+    },
+    {
+      "pregunta": "ist das frühstück inbegriffen?",
+      "respuesta": "Das Buffet-Frühstück ist in den meisten unserer Tarife enthalten. Es wird von 7:00 bis 10:30 Uhr serviert."
+    },
+    {
+      "pregunta": "haben sie zimmerservice?",
+      "respuesta": "Ja, wir bieten 24-Stunden-Zimmerservice. Sie finden die Speisekarte in Ihrem Zimmer."
+    },
+    {
+      "pregunta": "wo ist der pool?",
+      "respuesta": "Der Pool befindet sich auf dem Hoteldach im 12. Stock. Er ist von 6:00 bis 22:00 Uhr geöffnet."
+    },
+    {
+      "pregunta": "haben sie ein fitnessstudio?",
+      "respuesta": "Ja, unser Fitnesscenter befindet sich im 2. Stock und steht Gästen rund um die Uhr zur Verfügung."
+    },
+    {
+      "pregunta": "kann ich zusätzliche handtücher bekommen?",
+      "respuesta": "Natürlich können Sie zusätzliche Handtücher anfordern, indem Sie die Rezeption oder den Zimmerservice anrufen."
+    },
+    {
+      "pregunta": "ist das wlan kostenlos?",
+      "respuesta": "Ja, wir bieten kostenloses Hochgeschwindigkeits-WLAN im gesamten Hotel und in allen Zimmern."
+    },
+    {
+      "pregunta": "haben sie parkplätze?",
+      "respuesta": "Ja, wir haben eine Tiefgarage verfügbar. Die Kosten betragen 15$ pro Nacht für Gäste."
+    },
+    {
+      "pregunta": "kann ich mein gepäck nach dem check-out lassen?",
+      "respuesta": "Ja, Sie können Ihr Gepäck bis 18:00 Uhr kostenlos an der Rezeption lassen."
+    }
+  ],
+  "noResponse": "Entschuldigung, das kann ich noch nicht beantworten.",
+  "placeholder": "Stellen Sie mir eine Frage über das Hotel...",
+  "suggestions": ["Wann ist der Check-in?", "Ist das Frühstück inbegriffen?", "Haben Sie ein Fitnessstudio?"]
+}

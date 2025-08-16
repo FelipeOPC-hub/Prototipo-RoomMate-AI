@@ -1,0 +1,47 @@
+{
+  "preguntas": [
+    {
+      "pregunta": "quelle est l'heure d'arrivée?",
+      "respuesta": "L'enregistrement se fait à partir de 15h00. Si vous arrivez plus tôt, nous pouvons garder vos bagages."
+    },
+    {
+      "pregunta": "quelle est l'heure de départ?",
+      "respuesta": "Le départ doit être effectué avant 12h00. Vous pouvez demander un départ tardif selon disponibilité."
+    },
+    {
+      "pregunta": "le petit-déjeuner est-il inclus?",
+      "respuesta": "Le petit-déjeuner buffet est inclus dans la plupart de nos tarifs. Il est servi de 7h00 à 10h30."
+    },
+    {
+      "pregunta": "avez-vous un service en chambre?",
+      "respuesta": "Oui, nous offrons un service en chambre 24h/24. Vous pouvez consulter le menu dans votre chambre."
+    },
+    {
+      "pregunta": "où est la piscine?",
+      "respuesta": "La piscine se trouve sur le toit de l'hôtel, au 12ème étage. Elle est ouverte de 6h00 à 22h00."
+    },
+    {
+      "pregunta": "avez-vous une salle de sport?",
+      "respuesta": "Oui, notre centre de fitness est situé au 2ème étage et est disponible 24h/24 pour les clients."
+    },
+    {
+      "pregunta": "puis-je avoir des serviettes supplémentaires?",
+      "respuesta": "Bien sûr, vous pouvez demander des serviettes supplémentaires en appelant la réception ou le service en chambre."
+    },
+    {
+      "pregunta": "le wi-fi est-il gratuit?",
+      "respuesta": "Oui, nous offrons le Wi-Fi haut débit gratuit dans tout l'hôtel et dans toutes les chambres."
+    },
+    {
+      "pregunta": "avez-vous un parking?",
+      "respuesta": "Oui, nous avons un parking souterrain disponible. Le coût est de 15$ par nuit pour les clients."
+    },
+    {
+      "pregunta": "puis-je laisser mes bagages après le départ?",
+      "respuesta": "Oui, vous pouvez laisser vos bagages à la réception sans frais supplémentaires jusqu'à 18h00."
+    }
+  ],
+  "noResponse": "Désolé, je ne peux pas encore répondre à cela.",
+  "placeholder": "Posez-moi une question sur l'hôtel...",
+  "suggestions": ["Quelle est l'heure d'arrivée?", "Le petit-déjeuner est-il inclus?", "Avez-vous une salle de sport?"]
+}

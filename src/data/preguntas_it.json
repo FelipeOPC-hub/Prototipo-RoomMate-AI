@@ -1,0 +1,47 @@
+{
+  "preguntas": [
+    {
+      "pregunta": "qual è l'orario di check-in?",
+      "respuesta": "Il check-in è dalle 15:00 in poi. Se arriva prima, possiamo custodire i suoi bagagli."
+    },
+    {
+      "pregunta": "qual è l'orario di check-out?",
+      "respuesta": "Il check-out deve essere effettuato entro le 12:00. Può richiedere un check-out tardivo soggetto a disponibilità."
+    },
+    {
+      "pregunta": "la colazione è inclusa?",
+      "respuesta": "La colazione a buffet è inclusa nella maggior parte delle nostre tariffe. È servita dalle 7:00 alle 10:30."
+    },
+    {
+      "pregunta": "avete il servizio in camera?",
+      "respuesta": "Sì, offriamo servizio in camera 24 ore su 24. Può consultare il menu nella sua camera."
+    },
+    {
+      "pregunta": "dov'è la piscina?",
+      "respuesta": "La piscina si trova sul tetto dell'hotel, al 12° piano. È aperta dalle 6:00 alle 22:00."
+    },
+    {
+      "pregunta": "avete una palestra?",
+      "respuesta": "Sì, il nostro centro fitness si trova al 2° piano ed è disponibile 24 ore su 24 per gli ospiti."
+    },
+    {
+      "pregunta": "posso avere asciugamani extra?",
+      "respuesta": "Certamente, può richiedere asciugamani aggiuntivi chiamando la reception o il servizio in camera."
+    },
+    {
+      "pregunta": "il wi-fi è gratuito?",
+      "respuesta": "Sì, offriamo Wi-Fi ad alta velocità gratuito in tutto l'hotel e in tutte le camere."
+    },
+    {
+      "pregunta": "avete un parcheggio?",
+      "respuesta": "Sì, abbiamo un parcheggio sotterraneo disponibile. Il costo è di $15 a notte per gli ospiti."
+    },
+    {
+      "pregunta": "posso lasciare i bagagli dopo il check-out?",
+      "respuesta": "Sì, può lasciare i bagagli alla reception senza costi aggiuntivi fino alle 18:00."
+    }
+  ],
+  "noResponse": "Mi dispiace, non posso ancora rispondere a questo.",
+  "placeholder": "Fammi una domanda sull'hotel...",
+  "suggestions": ["Qual è l'orario di check-in?", "La colazione è inclusa?", "Avete una palestra?"]
+}

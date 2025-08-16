@@ -1,0 +1,47 @@
+{
+  "preguntas": [
+    {
+      "pregunta": "what time is check-in?",
+      "respuesta": "Check-in is from 3:00 PM onwards. If you arrive earlier, we can store your luggage."
+    },
+    {
+      "pregunta": "what time is check-out?",
+      "respuesta": "Check-out must be completed before 12:00 PM. You can request late check-out subject to availability."
+    },
+    {
+      "pregunta": "is breakfast included?",
+      "respuesta": "Buffet breakfast is included in most of our rates. It's served from 7:00 AM to 10:30 AM."
+    },
+    {
+      "pregunta": "do you have room service?",
+      "respuesta": "Yes, we offer 24-hour room service. You can find the menu in your room."
+    },
+    {
+      "pregunta": "where is the pool?",
+      "respuesta": "The pool is located on the hotel rooftop, on the 12th floor. It's open from 6:00 AM to 10:00 PM."
+    },
+    {
+      "pregunta": "do you have a gym?",
+      "respuesta": "Yes, our fitness center is located on the 2nd floor and is available 24 hours for guests."
+    },
+    {
+      "pregunta": "can i get extra towels?",
+      "respuesta": "Of course, you can request additional towels by calling reception or room service."
+    },
+    {
+      "pregunta": "is wi-fi free?",
+      "respuesta": "Yes, we offer complimentary high-speed Wi-Fi throughout the hotel and in all rooms."
+    },
+    {
+      "pregunta": "do you have parking?",
+      "respuesta": "Yes, we have underground parking available. The cost is $15 per night for guests."
+    },
+    {
+      "pregunta": "can i leave my luggage after check-out?",
+      "respuesta": "Yes, you can leave your luggage at reception at no additional cost until 6:00 PM."
+    }
+  ],
+  "noResponse": "Sorry, I can't answer that yet.",
+  "placeholder": "Ask me a question about the hotel...",
+  "suggestions": ["What time is check-in?", "Is breakfast included?", "Do you have a gym?"]
+}
